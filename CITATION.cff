@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use quantkernel-lab in quantization research or inference calibration pipelines, please cite it as below."
+title: "QuantKernel-Lab: Zero-Dependency OCP FP8/NVFP4/MXFP4 Emulator, Hadamard Rotation & SmoothQuant Lab"
+authors:
+  - family-names: "Basu Mallick"
+    given-names: "Bilwasiva"
+    affiliation: "The Ohio State University"
+version: "1.0.0"
+date-released: "2026-12-30"
+license: "MIT"
+repository-code: "https://github.com/Bilwasiva/quantkernel-lab"
+url: "https://bilwasiva.github.io/projects/#spec=quantkernel-lab-oss"
+keywords:
+  - quantization
+  - fp8
+  - nvfp4
+  - mxfp4
+  - hadamard-transform
+  - smoothquant
+  - llm-inference

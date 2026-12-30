@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "quantkernel-lab"
+version = "1.0.0"
+description = "Zero-dependency Python 3.10-3.13 FP8 (E4M3/E5M2) & NVFP4/MXFP4 microscaling block quantization emulator, O(n log n) Hadamard outlier rotation (QuaRot/SpinQuant), and SmoothQuant lab."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [
+  {name = "Bilwasiva Basu Mallick", email = "tintinmyself@gmail.com"}
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://bilwasiva.github.io/projects/#spec=quantkernel-lab-oss"
+Repository = "https://github.com/Bilwasiva/quantkernel-lab"
+
+[project.scripts]
+quantkernel = "quantkernel_lab.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
